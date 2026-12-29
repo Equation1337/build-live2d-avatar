@@ -1,4 +1,4 @@
 interface:
   display_name: "Live2D 角色制作与面捕"
-  short_description: "从分层立绘或三渲二角色制作 Live2D 模型，验证视线、表情和物理跟随"
-  default_prompt: "请用 $build-live2d-avatar 把我的角色制作成可面捕的 Live2D 模型，并检验关键动作。"
+  short_description: "从三渲二或分层立绘制作 Live2D，复核面捕、手臂、物理与 OBS 遮挡"
+  default_prompt: "请用 $build-live2d-avatar 检查我的角色，按需求修复面捕、肩肘腕或直播画面遮挡，并说明实际验证范围。"

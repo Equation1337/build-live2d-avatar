@@ -12,6 +12,9 @@
 
 ## 工具
 
+- [肩肘腕修形](references/arm-motion.md) 说明三段网格、局部跟随和回归采样。使用 [check_arm_reports.py](scripts/check_arm_reports.py) 复核已有的同规格关节报告和运行日志。
+- [直播布局与防遮挡](references/streaming.md) 说明如何在 OBS 预留模型活动范围，检查主屏幕、待机、弹幕、礼物与曲名。
+
 - [分层与网格](references/layers.md) 说明透明层、遮挡、正交镜头和裁剪坐标。
 - [生成网格与写入](scripts/layer_mesh.py) 提供画布、矩形网格、双眼裁切、关键帧透明度与写入回读。需要自行准备有授权的分层素材和针对角色的形变函数。命令行示例仅生成测试平面。
 - [静态检查](scripts/check_package.py) 核对运行目录、贴图尺寸、引用路径、物理链和图集重叠。
